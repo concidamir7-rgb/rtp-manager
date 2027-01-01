@@ -1,6 +1,6 @@
 // Keeps the whole game in the phone, so it opens without a connection. armar.sh writes the version:
 // when it changes, the phone downloads everything again and uses it the next time the game is opened.
-const VERSION = "d5202f483e36";
+const VERSION = "c7f488fcdbf6";
 const CACHE = "rtp-manager-" + VERSION;
 const FILES = ["./", "juego.html", "app.js", "app.css", "manifest.webmanifest", "icono-180.png", "icono-192.png", "icono-512.png"];
 
